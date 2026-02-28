@@ -22,7 +22,6 @@
 ### 1. 安装依赖
 
 ```bash
-   cd /Users/domi/Desktop/微聊
    npm install
 ```
 
